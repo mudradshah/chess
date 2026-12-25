@@ -1,0 +1,14 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700;800&family=Playfair+Display:wght@400;500;600;700&display=swap');
+
+/* Main Heading Font */
+h1 {
+    font-family: 'Cinzel', serif;
+    font-weight: 700;
+}
+
+/* Chessboard Text Font */
+h3 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 600;
+}
